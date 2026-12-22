@@ -1,16 +1,15 @@
-# Ember — GitHub profile dashboard
+# Ember Amber — GitHub profile dashboard
 
-## Installation
-Copy the contents of this directory (not the enclosing folder) into the public GitHub profile repository **Vibhav1207/Vibhav1207**. Keep the hidden .github folder, assets and scripts folders at the repository root alongside README.md.
+Replace the contents in the root of Vibhav1207/Vibhav1207 with the files here. Preserve the data, assets, scripts and hidden .github folders. Upload onto main together (using Git is recommended).
 
-1. Commit the files to the default branch.
-2. In the repository Actions tab, select **Update profile dashboard** and click **Run workflow**.
-3. The workflow writes the real statistics back to the repository and repeats every six hours. It uses the repository's automatically provided GITHUB_TOKEN; no personal access token is included or required for the intended public-data query.
-4. If write access is blocked, check repository Settings → Actions → General → Workflow permissions and your organization policies. If the API query cannot run, inspect the Actions log; existing dashboard data is preserved.
+The supplied cards are prepopulated with the public GitHub snapshot verified December 22, 2026: 47 public repositories, 47 followers, 65 starred repositories (repositories you have starred, NOT stars earned) and 472 contributions in the past year. The activity calendar is based on the publicly displayed day-by-day data. The date on the SVG tells readers when the data was captured.
 
-## Customization
-Edit scripts/build.mjs for wording, colors, SVG cards, stack, artwork and project selection. Run `node scripts/build.mjs --offline` to regenerate placeholders locally (this deliberately replaces the live data with empty placeholders). Commit and run the workflow to restore live data.
+The workflow triggers automatically when the generator, snapshot, or workflow changes on main. It also runs every six hours and can be started in Actions → Update profile dashboard → Run workflow. It uses the repository GITHUB_TOKEN for the GraphQL request and falls back to public GitHub REST and contribution calendar if necessary.
 
-SVG files are normal GitHub README images; animation uses SVG/CSS rather than JavaScript embedded in the README. Links remain ordinary Markdown/HTML anchors. GitHub image caching and browser settings may affect animation or refresh timing. The Discord badge and view counter use external services and may not load if those services are unavailable.
+If the workflow fails, look at its Generate dashboard or Commit refreshed cards logs. Confirm that write permissions are allowed in Settings → Actions → General → Workflow permissions. The last successfully generated cards remain visible even if the refresh fails. Never paste a personal token into a public repository.
 
-The dashboard fetches public repository stars/counts, followers, past-year commit contributions and the contribution calendar from the GitHub GraphQL API. A current streak is computed from consecutive contribution days, allowing the current day to be empty. The supplied offline assets contain no invented numbers. The original design mockup was adapted to use original vector shapes, no AI-generated artwork or character.
+To regenerate with the saved snapshot locally: node scripts/build.mjs --offline.
+
+The broken third-party Discord presence image has been replaced with a reliable local SVG link; it does not claim to report online/offline status. The small profile-views badge is still an external service.
+
+Colors and animation are editable in scripts/build.mjs. Contribution colors represent actual GitHub activity intensity. Active cells shimmer in a staggered wave, and the intrusive scanning line has been removed. Reduced-motion settings disable the CSS animations where supported.
