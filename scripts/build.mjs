@@ -7,8 +7,29 @@ const out = path.join(root,'assets');
 fs.mkdirSync(out,{recursive:true});
 const username = 'Vibhav1207';
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const write=(name,s)=>fs.writeFileSync(path.join(out,name+'.svg'),s);
-const palette=['#30271b','#86501c','#d83016','#ff2200','#ffe363'];
+const write = (name, s) => {
+  const themedSVG = s.replace(
+    /#[0-9a-fA-F]{6}\b/g,
+    color => redTheme[color.toLowerCase()] || color
+  );
+
+  fs.writeFileSync(path.join(out, name + '.svg'), themedSVG);
+};
+const palette = [
+  '#261619', // 0 contributions
+  '#7F1D1D', // 1–4 contributions
+  '#DC2626', // 5–9 contributions
+  '#FF5733', // 10–19 contributions
+  '#FFD166'  // 20+ contributions
+];
+
+function getContributionColor(count) {
+  if (count === 0) return palette[0];
+  if (count <= 4) return palette[1];
+  if (count <= 9) return palette[2];
+  if (count <= 19) return palette[3];
+  return palette[4];
+}
 const defs = `<defs>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdc66"/><stop offset=".4" stop-color="#ff9e20"/><stop offset="1" stop-color="#f87716"/></linearGradient>
  <linearGradient id="hot"><stop stop-color="#ffe571"/><stop offset=".55" stop-color="#ffb230"/><stop offset="1" stop-color="#ff7a16"/></linearGradient>
@@ -121,7 +142,9 @@ for(let c=0;c<Math.max(53,weeks.length);c++){
  const week=weeks[c];for(let r=0;r<7;r++){
   const day=week?.contributionDays.find(d=>new Date(d.date+'T00:00:00Z').getUTCDay()===r);
   const active=Boolean(day?.contributionCount);
-  const fill=day?palette[Math.max(0,levels.indexOf(day.contributionLevel))]:'#251f18';
+  const fill = getContributionColor(
+  day?.contributionCount ?? 0
+);
   activity+=`<rect x="${25+c*12.7}" y="${70+r*13}" width="10" height="10" rx="2" fill="${fill}"${active?' class="spark" style="animation-delay:'+(-((c*0.082+r*0.14)%4.5)).toFixed(2)+'s"':''}${day?'':' stroke="#3d3020" stroke-width=".5"'}>${day?'<title>'+esc(day.date+': '+day.contributionCount+' contributions')+'</title>':''}</rect>`;
  }
 }
