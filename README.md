@@ -1,70 +1,193 @@
-## 🚀 About Me
 
-Hi! I'm **Vibhav Patel** — a passionate **Back End Developer** specializing in **Python Applications**.
+<div align="center">
 
-[![GitHub Followers](https://img.shields.io/github/followers/Vibhav1207?label=Followers&style=social)](https://github.com/Vibhav1207)
-[![GitHub Stars](https://img.shields.io/github/stars/Vibhav1207?label=Stars&style=social)](https://github.com/Vibhav1207?tab=repositories)
-[![Discord Presence](https://lanyard.cnrad.dev/api/1021829409705037855?theme=light&bg=809ecf&animated=true&hideDiscrim=true&borderRadius=30px)](https://discord.com/users/1021829409705037855)
-<!-- Replace with your Discord ID above -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:2563eb&height=220&section=header&text=Vibhav%20Patel&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20Cloud%20Enthusiast&descAlignY=58&descSize=18"/>
 
----
+<a href="https://github.com/Vibhav1207">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+systems+that+scale.;Python+%7C+Flask+%7C+PostgreSQL;Deploying+production+systems+on+AWS;Turning+complex+problems+into+clean+code."/>
+</a>
 
-## 🛠️ Skills
+<br/>
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-Vibhav1207-0d1117?style=for-the-badge&logo=github)](https://github.com/Vibhav1207)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-2563eb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vibhavpatel2007@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1021829409705037855)
 
-### Tools
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Replit](https://img.shields.io/badge/Replit-000000?style=for-the-badge&logo=replit&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=Vibhav1207&style=flat-square&color=2563eb&label=PROFILE+VISITORS"/>
+
+</div>
 
 ---
 
-## 👾 Live Status
+### `01 / WHOAMI`
 
-<!-- VS Code Live badge -->
-[![VSCode Now Playing](https://vscode-now-playing.vercel.app/api/status?user=your_github_username)](https://github.com/antfu/vscode-now)
-<!-- Replace 'your_github_username' with your VSCode Now username and follow their setup! -->
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Vibhav Patel"
+        self.role = "Backend Developer"
+        self.location = "India"
+        self.education = "Computer Science & Engineering"
 
-<!-- Discord Presence badge (auto-updating) -->
-[![Discord Presence](https://lanyard.cnrad.dev/api/1021829409705037855?theme=dark&bg=23272a&animated=true&hideDiscrim=true&borderRadius=30px)](https://discord.com/users/1021829409705037855)
+        self.interests = [
+            "Backend Engineering",
+            "Cloud Infrastructure",
+            "System Design",
+            "Database Architecture",
+            "Automation"
+        ]
 
-> **🟢 If the Discord badge is green, I'm online! If not, I'm away or offline.  
-> 💻 VSCode badge shows what I'm working on right now (if enabled).**
+    def currently_building(self):
+        return "Reliable systems for real-world problems."
+
+    def philosophy(self):
+        return "Build. Break. Debug. Improve. Repeat."
+
+
+me = Developer()
+```
+
+I am a Computer Science student and backend developer
+focused on building reliable, scalable and production-ready
+applications.
+
+My work revolves around backend architecture, database
+systems, cloud deployments and automating complex workflows.
 
 ---
 
-## 📈 GitHub Stats
+### `02 / TECH ARSENAL`
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vibhav1207&theme=juicyfresh&title=Stars,Commit,Repo,Join&no-frame=true" height="130em"/>
-  <br /><br />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Vibhav1207&theme=dark" height="160em"/>
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=vibhav1207&color=brightgreen" alt="Profile views" height="40em"/>
-</p>
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=flask,postgres&theme=dark"/>
+
+**Cloud & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,nginx,vercel&theme=dark"/>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,bash&theme=dark"/>
+
+</div>
 
 ---
 
-## 🔗 Connect with Me
+### `03 / FEATURED ENGINEERING`
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1021829409705037855)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vibhavpatel2007@gmail.com)
+<table>
+<tr>
+<td>
+
+<h3>Techfest IIT Bombay — Hospitality Management System</h3>
+
+<img src="https://img.shields.io/badge/Production-Deployed-22c55e?style=flat-square"/>
+<img src="https://img.shields.io/badge/Infrastructure-AWS-FF9900?style=flat-square&logo=amazonaws"/>
+<img src="https://img.shields.io/badge/Event-Techfest%20IIT%20Bombay-2563eb?style=flat-square"/>
+
+A production hospitality management platform used during
+Techfest IIT Bombay, designed to streamline accommodation,
+participant verification and room allocation operations.
+
+**Engineering highlights**
+
+- Automated group-based room allocation engine.
+- QR-based participant verification and check-in.
+- Bidirectional Google Sheets and PostgreSQL synchronization.
+- AWS EC2 deployment with Nginx and Gunicorn.
+- Automated accommodation emails using AWS SES.
+- Emergency backup and disaster recovery workflows.
+- Real-time operational dashboards and counter management.
+
+**Stack**
+
+`Python` `Flask` `PostgreSQL` `JavaScript`
+`AWS EC2` `AWS SES` `Nginx` `Gunicorn`
+`Google Sheets API`
+
+</td>
+</tr>
+</table>
 
 ---
 
-<details>
-  <summary>How to enable live VS Code and Discord status badges?</summary>
-  
-  - **Discord Status:**  
-    The badge above uses [Lanyard](https://api.lanyard.rest/) (no setup needed, just your Discord user ID).
-  
-  - **VS Code Status:**  
-    Use [VSCode Now](https://github.com/antfu/vscode-now) or [vscode-rich-presence](https://github.com/Phoscur/vscode-rich-presence) to broadcast your VS Code activity.
-    - Install the extension and follow setup instructions.
-    - Update the badge link above with your username if needed.
+### `04 / SYSTEM ACTIVITY`
 
-</details>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vibhav1207&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=60a5fa&text_color=c9d1d9&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vibhav1207&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Vibhav1207&hide_border=true&background=0D1117&ring=60A5FA&fire=2563EB&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vibhav1207&bg_color=0d1117&color=60a5fa&line=2563eb&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Timeline"/>
+
+</div>
+
+---
+
+### `05 / CONTRIBUTION MATRIX`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vibhav1207/Vibhav1207/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vibhav1207/Vibhav1207/output/github-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Vibhav1207/Vibhav1207/output/github-snake-dark.svg"/>
+</picture>
+
+</div>
+
+---
+
+### `06 / LIVE PRESENCE`
+
+<div align="center">
+
+<a href="https://discord.com/users/1021829409705037855">
+  <img src="https://lanyard.cnrad.dev/api/1021829409705037855?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=12px"/>
+</a>
+
+<br/>
+
+`Probably debugging something that worked yesterday.`
+
+</div>
+
+---
+
+### `07 / CURRENT FOCUS`
+
+```text
+> Backend Architecture       [ ACTIVE ]
+> Cloud Computing & AWS      [ ACTIVE ]
+> Data Structures & Algo     [ LEARNING ]
+> System Design              [ EXPLORING ]
+> Production Engineering     [ BUILDING ]
+```
+
+---
+
+<div align="center">
+
+### Good software is built. Great software is engineered.
+
+**Vibhav Patel**
+
+`Always building. Always learning.`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:2563eb&height=120&section=footer"/>
+
+</div>
