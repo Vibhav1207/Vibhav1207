@@ -8,7 +8,7 @@ fs.mkdirSync(out,{recursive:true});
 const username = 'Vibhav1207';
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const write=(name,s)=>fs.writeFileSync(path.join(out,name+'.svg'),s);
-const palette=['#30271b','#86501c','#cf721c','#ffa126','#ffe363'];
+const palette=['#30271b','#86501c','#d83016','#ff2200','#ffe363'];
 const defs = `<defs>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdc66"/><stop offset=".4" stop-color="#ff9e20"/><stop offset="1" stop-color="#f87716"/></linearGradient>
  <linearGradient id="hot"><stop stop-color="#ffe571"/><stop offset=".55" stop-color="#ffb230"/><stop offset="1" stop-color="#ff7a16"/></linearGradient>
