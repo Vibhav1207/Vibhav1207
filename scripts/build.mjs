@@ -7,6 +7,33 @@ const out = path.join(root,'assets');
 fs.mkdirSync(out,{recursive:true});
 const username = 'Vibhav1207';
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const redTheme = {
+  '#ffdc66': '#ff8a80',
+  '#ff9e20': '#ef4444',
+  '#f87716': '#b91c1c',
+  '#ffe571': '#ff9999',
+  '#ffb230': '#ff3333',
+  '#ff7a16': '#dc2626',
+  '#ff9b1f': '#ff2020',
+  '#261e15': '#281215',
+  '#14110d': '#140c0e',
+  '#211a11': '#211013',
+  '#ffb633': '#ff5555',
+  '#ffb02e': '#ef4444',
+  '#77532c': '#672b32',
+  '#3b2a16': '#39191e',
+  '#b57826': '#b91c1c',
+  '#ffe2ac': '#ffc4c4',
+  '#ff9d36': '#ff3030',
+  '#ff8b25': '#dc2626',
+  '#ffc04a': '#ff6666',
+  '#ffcf72': '#ff9999',
+  '#ffab57': '#ff7777',
+  '#ffaf3c': '#ff4444',
+  '#ffd16b': '#ff8888',
+  '#100e0b': '#10090c'
+};
+
 const write = (name, s) => {
   const themedSVG = s.replace(
     /#[0-9a-fA-F]{6}\b/g,
